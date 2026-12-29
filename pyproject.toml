@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "syfy-companion"
+version = "0.1.0"
+description = "AI-Powered Smart Medicine Dispenser Companion: scheduling, adherence tracking, refill & interaction alerts."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+syfy = "syfy.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
